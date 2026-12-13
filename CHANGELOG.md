@@ -1,3 +1,10 @@
+## [1.1.2](https://github.com/rjlee/actual-landg-pension/compare/v1.1.1...v1.1.2) (2026-12-13)
+
+
+### Bug Fixes
+
+* **ci:** bump Node.js to 26.13.0 for semantic-release 26 ([2b96aae](https://github.com/rjlee/actual-landg-pension/commit/2b96aaedd0b0345a02247117567d1c5067ddd5be))
+
 ## [1.1.1](https://github.com/rjlee/actual-landg-pension/compare/v1.1.0...v1.1.1) (2026-05-27)
 
 
